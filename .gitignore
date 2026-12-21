@@ -1,0 +1,8 @@
+# private data (never uploaded)
+data/raw/
+data/private/
+*.db
+
+# system and notebook files
+.DS_Store
+.ipynb_checkpoints/

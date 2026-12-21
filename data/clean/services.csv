@@ -1,0 +1,5 @@
+﻿service,price,duration_min
+Haircut ,20,30
+Haircut + Black Dye,30,50
+Haircut + Colored Dye,35,50
+Haircut + Enhancement,25,45

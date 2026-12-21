@@ -1,0 +1,14 @@
+event,event_type,start_date,end_date
+Fall 2025 campaign,campaign,2025-09-01,2025-09-01
+Christmas 2025 campaign,campaign,2025-12-01,2025-12-01
+Spring 2026 campaign,campaign,2026-01-01,2026-01-01
+Summer 2026 campaign,campaign,2026-05-01,2026-05-01
+Fall 2026 campaign,campaign,2026-08-01,2026-08-01
+Summer 2026 away (part 1),closure,2026-06-01,2026-06-21
+Summer 2026 away (part 2),closure,2026-06-25,2026-08-07
+Thanksgiving 2025 away,closure,2025-11-26,2025-12-03
+Christmas Break 2025 away,closure,2025-12-22,2026-01-08
+Valentines 2026 away,closure,2026-02-12,2026-02-19
+Fall Break 2026 away,closure,2026-10-03,2026-10-15
+Research Fieldwork 2026 away,closure,2026-10-30,2026-10-31
+Thanksgiving 2026 away,closure,2026-11-16,2026-12-03
